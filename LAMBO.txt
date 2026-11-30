@@ -675,22 +675,10 @@
       </div>
     </div>
 
-    <!-- STEP 07: Equity & Drawdown Curves -->
+<!-- STEP 07: Trade Log Table -->
     <div class="card">
       <div class="card-header">
-        <h2 class="card-title"><span class="step-pill">STEP 07</span>逐日 MTM 複利淨值與回撤對照（目前方案 vs 前一方案 vs Buy &amp; Hold）</h2>
-        <label class="chk-line" style="font-size:0.79rem;"><input type="checkbox" id="chkLogEq" checked onchange="renderEqCharts()" /> 淨值對數座標</label>
-      </div>
-      <div class="eq-grid">
-        <div class="chart-box"><canvas id="eqChart"></canvas></div>
-        <div class="chart-box"><canvas id="ddChart"></canvas></div>
-      </div>
-    </div>
-
-    <!-- STEP 08: Trade Log Table -->
-    <div class="card">
-      <div class="card-header">
-        <h2 class="card-title"><span class="step-pill">STEP 08</span>逐筆交易紀錄（共 <span id="tradeCountSpan">0</span> 筆・點擊任意列立即定位 K 線）</h2>
+        <h2 class="card-title"><span class="step-pill">STEP 07</span>逐筆交易紀錄（共 <span id="tradeCountSpan">0</span> 筆・點擊任意列立即定位 K 線）</h2>
         <div style="display:flex; gap:8px; flex-wrap:wrap;">
           <button class="btn sm primary" onclick="exportExcel()">一鍵匯出多頁 Excel (.xlsx)</button>
           <button class="btn sm accent" onclick="exportCSV()">下載明細 CSV</button>
@@ -714,10 +702,18 @@
         </table>
       </div>
     </div>
-  </div>
-</div>
 
-<script>
+    <!-- STEP 08: Equity & Drawdown Curves -->
+    <div class="card">
+      <div class="card-header">
+        <h2 class="card-title"><span class="step-pill">STEP 08</span>逐日 MTM 複利淨值與回撤對照（目前方案 vs 前一方案 vs Buy &amp; Hold）</h2>
+        <label class="chk-line" style="font-size:0.79rem;"><input type="checkbox" id="chkLogEq" checked onchange="renderEqCharts()" /> 淨值對數座標</label>
+      </div>
+      <div class="eq-grid">
+        <div class="chart-box"><canvas id="eqChart"></canvas></div>
+        <div class="chart-box"><canvas id="ddChart"></canvas></div>
+      </div>
+    </div>    
 // =========================================================================
 // 1. 全域狀態、預設範例、自訂均線狀態與 19 項統計定義
 // =========================================================================
